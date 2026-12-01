@@ -1,0 +1,38 @@
+/* LUMEN DRIFT cabinet chrome: deep-space backdrop, neon frame, help strip. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #05060f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Verdana, sans-serif;
+  background: radial-gradient(1200px 700px at 50% 20%, #101a3d 0%, #05060f 60%);
+}
+#cabinet {
+  width: min(1000px, 96vw);
+  padding: 14px 14px 10px;
+  border: 2px solid #2b3a6e;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #0b1026, #070a1a);
+  box-shadow: 0 0 42px rgba(64, 120, 255, 0.25), inset 0 0 30px rgba(0, 0, 0, 0.6);
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #04050d;
+  cursor: crosshair;
+}
+#help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  justify-content: center;
+  padding: 10px 4px 2px;
+  color: #8fa3d9;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+#help b { color: #ffd75e; font-weight: 600; }
